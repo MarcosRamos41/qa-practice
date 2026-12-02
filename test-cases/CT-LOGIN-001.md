@@ -31,7 +31,11 @@ O usuário deve ser redirecionado para a página de produtos.
 
 ## Registro da execução
 
-- **Resultado obtido:** Login concluido e Usuario direcionado para pagina de produtos
+- **Data:** 02/12/2026
+- **Ambiente:** Chrome / Windows 11
+- **Resultado obtido:** Usuário autenticado e
+  redirecionado para /inventory.html.
 - **Status:** Aprovado
+
 
 
