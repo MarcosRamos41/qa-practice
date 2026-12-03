@@ -1,4 +1,4 @@
-# CT-LOGIN-001 - Login com usuário inexistente
+# CT-LOGIN-001 - Login com usuário vazio
 
 ## informações gerais
 
