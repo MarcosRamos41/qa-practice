@@ -1,4 +1,4 @@
-# CT-LOGIN-001 - Login com usuário vazio
+# CT-LOGIN-004 - Login com usuário vazio
 
 ## informações gerais
 
@@ -19,8 +19,8 @@
 ## Passos para execução
 
 1. Acessar o SauceDemo.
-3. Informar a senha.
-4. Clicar no botão Login.
+2. Informar a senha.
+3. Clicar no botão Login.
 
 ## Resultado esperado
 
